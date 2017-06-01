@@ -1,1 +1,1 @@
-Welcome to the Biblioteka_Studenta_final wiki!
+[WIKI](https://github.com/janek9971/Projekt-pumo-Jankowski-Lukowiak-/wiki)
