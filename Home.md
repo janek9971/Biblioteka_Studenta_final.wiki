@@ -1,1 +1,1 @@
-[WIKI](https://github.com/janek9971/Projekt-pumo-Jankowski-Lukowiak-/wiki)
+Odnośnik do wiki [WIKI](https://github.com/janek9971/Projekt-pumo-Jankowski-Lukowiak-/wiki)
